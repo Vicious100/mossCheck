@@ -91,7 +91,6 @@ Produces:
 * **test02.asm** → Error-handling test (invalid instructions, duplicate labels, etc.).
 * **test03.asm** → Demonstrates `SET` pseudo-instruction.
 * **bubble.asm** → Bubble sort implementation.
-* **Additional examples** → For extended validation of assembler and emulator.
 
 ---
 
